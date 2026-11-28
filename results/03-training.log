@@ -1,0 +1,9 @@
+Training on 12 MIDI files | 480 windows | 22 pitches
+Epoch  1/60 | next-note loss 3.021
+Epoch 10/60 | next-note loss 1.791
+Epoch 20/60 | next-note loss 1.319
+Epoch 30/60 | next-note loss 1.064
+Epoch 40/60 | next-note loss 0.910
+Epoch 50/60 | next-note loss 0.814
+Epoch 60/60 | next-note loss 0.742
+Saved model to results\03-melody-model.npz
